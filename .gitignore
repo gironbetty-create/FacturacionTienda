@@ -1,0 +1,18 @@
+# Archivos compilados de Java
+*.class
+bin/
+out/
+build/
+target/
+
+# Configuración de Visual Studio Code
+.vscode/
+
+# Configuración de Eclipse
+.project
+.classpath
+.settings/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
