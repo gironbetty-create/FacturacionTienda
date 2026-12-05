@@ -5,8 +5,10 @@ public class FacturacionTienda {
 
   private static final int CLIENTE_ESTUDIANTE = 1;
   private static final int CLIENTE_JUBILADO = 2;
+  private static final int CLIENTE_FRECUENTE = 3;
   private static final double DESCUENTO_ESTUDIANTE = 0.10;
   private static final double DESCUENTO_JUBILADO = 0.15;
+  private static final double DESCUENTO_FRECUENTE = 0.05;
   private static final double GASTOS_ENVIO = 4.95;
   private static final double IVA = 0.21;
   /**
@@ -68,6 +70,8 @@ public class FacturacionTienda {
       subtotal *= 1 - DESCUENTO_ESTUDIANTE;
     } else if (tipoCliente == CLIENTE_JUBILADO) {
       subtotal *= 1 - DESCUENTO_JUBILADO;
+    } else if (tipoCliente == CLIENTE_FRECUENTE) {
+      subtotal *= 1 - DESCUENTO_FRECUENTE;
     }
     return subtotal;
   }
