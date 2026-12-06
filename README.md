@@ -29,3 +29,7 @@ FacturacionTienda es un programa desarrollado en Java que calcula el importe fin
 3. Ejecutar el programa:
 
    java FacturacionTienda
+
+## Flujo de trabajo con Git
+
+El proyecto utiliza ramas para organizar los cambios y Pull Requests para revisar e integrar las modificaciones en la rama principal (`main`).
